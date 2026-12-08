@@ -1,9 +1,4 @@
-const campaign = new URLSearchParams(window.location.search).get("campaign");
-const endDate = new Date(
-  campaign === "kbd-2026-12-11"
-    ? "2026-12-11T23:59:59+03:00"
-    : "2026-12-04T23:59:59+03:00"
-);
+const endDate = new Date("2026-12-11T23:59:59+03:00");
 function getWordForm(n, forms) {
   return forms[
     n % 10 === 1 && n % 100 !== 11

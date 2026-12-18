@@ -1,4 +1,4 @@
-const endDate = new Date("2026-12-15T23:59:59+03:00");
+const endDate = new Date("2026-12-20T23:59:59+03:00");
 function getWordForm(n, forms) {
   return forms[
     n % 10 === 1 && n % 100 !== 11
